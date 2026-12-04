@@ -298,8 +298,6 @@ function ProjectVisual({ project, language }: { project: PortfolioProject; langu
       ) : (
         <div className="project-art-placeholder" aria-hidden="true">
           <span className="project-art-orbit" />
-          <span className="project-art-index">{project.id}</span>
-          <span className="project-art-icon"><Code2 size={26} strokeWidth={1.4} /></span>
         </div>
       )}
     </div>
@@ -417,6 +415,7 @@ function App() {
           <span className="sidebar-label">{language === 'en' ? 'FIND ME ELSEWHERE' : 'តាមដានខ្ញុំ'}</span>
           <a href="https://github.com/muoylyna" target="_blank" rel="noreferrer"><Github size={15} /> GitHub <ArrowUpRight size={12} /></a>
           <a href="mailto:muoylyna58@gmail.com"><Mail size={15} /> {language === 'en' ? 'Email' : 'អ៊ីមែល'} <ArrowUpRight size={12} /></a>
+          <a href="https://t.me/muoylina111" target="_blank" rel="noreferrer"><Send size={15} /> Telegram <ArrowUpRight size={12} /></a>
         </div>
         <div className="sidebar-preview"><PhonePreview language={language} /></div>
         <div className="sidebar-foot"><span className="status-dot" /> {t.availableStatus} <span>© {new Date().getFullYear()}</span></div>
@@ -444,6 +443,11 @@ function App() {
               <ChevronDown size={11} className="language-chevron" />
             </div>
           </nav>
+          <div className="header-socials">
+            <a href="https://github.com/muoylyna" target="_blank" rel="noreferrer" aria-label="GitHub"><Github size={17} /></a>
+            <a href="mailto:muoylyna58@gmail.com" aria-label={t.emailLabel}><Mail size={17} /></a>
+            <a href="https://t.me/muoylina111" target="_blank" rel="noreferrer" aria-label="Telegram"><Send size={17} /></a>
+          </div>
           <div className="topbar-index"><span>{t.portfolioLabel}</span><span>01 — 05</span></div>
         </header>
 
@@ -471,6 +475,17 @@ function App() {
             <div className="hero-coordinate"><span>L1N4</span><i /><span>{t.sidebarDescription}</span></div>
           </div>
           <div className="hero-art">
+            <div className="hero-tech-orbit" aria-hidden="true">
+              <span className="tech-orbit-ring tech-orbit-ring-one" />
+              <span className="tech-orbit-ring tech-orbit-ring-two" />
+              <span className="tech-orbit-ring tech-orbit-ring-three" />
+              <span className="tech-orbit-node tech-node-react">React</span>
+              <span className="tech-orbit-node tech-node-js">JS</span>
+              <span className="tech-orbit-node tech-node-php">PHP</span>
+              <span className="tech-orbit-node tech-node-sql">SQL</span>
+              <span className="tech-orbit-node tech-node-ts">TS</span>
+              <span className="tech-orbit-node tech-node-css">CSS</span>
+            </div>
             <div className="hero-orbit orbit-one" /><div className="hero-orbit orbit-two" />
             <div className="floating-cube cube-one"><span /><span /><span /></div>
             <div className="floating-cube cube-two"><span /><span /><span /></div>
@@ -589,7 +604,7 @@ function App() {
               <div className="contact-methods">
                 <a className="contact-method" href="mailto:muoylyna58@gmail.com"><span className="contact-icon"><Mail size={14} /></span><span><small>{t.emailLabel}</small><strong>muoylyna58@gmail.com</strong></span><ArrowUpRight size={12} /></a>
                 <a className="contact-method" href="https://github.com/muoylyna" target="_blank" rel="noreferrer"><span className="contact-icon"><Github size={14} /></span><span><small>GITHUB</small><strong>github.com/muoylyna</strong></span><ArrowUpRight size={12} /></a>
-                <div className="contact-method disabled-method"><span className="contact-icon"><MessageCircle size={14} /></span><span><small>TELEGRAM · LINKEDIN</small><strong>{language === 'en' ? 'Links to be added' : 'តំណភ្ជាប់នឹងបន្ថែមពេលក្រោយ'}</strong></span><span className="soon-label">{language === 'en' ? 'SOON' : 'ពេលក្រោយ'}</span></div>
+                <a className="contact-method" href="https://t.me/muoylina111" target="_blank" rel="noreferrer"><span className="contact-icon"><MessageCircle size={14} /></span><span><small>TELEGRAM</small><strong>@muoylina111</strong></span><ArrowUpRight size={12} /></a>
               </div>
               <form className="contact-form" onSubmit={handleSubmit}>
                 <label><span>{t.name}</span><input name="name" required placeholder="L1N4" autoComplete="name" /></label>

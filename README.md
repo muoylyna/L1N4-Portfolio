@@ -1,44 +1,60 @@
-# L1N4 — Developer Portfolio
+# L1N4 Portfolio
 
-A responsive personal portfolio for L1N4, a Full Stack Developer. The site presents an introduction, skills, selected work, about information, certificates, and contact options in English and Khmer.
+A polished, responsive personal portfolio for L1N4, a Full Stack Developer. It presents selected work, technical interests, background, and contact links in English and Khmer.
+
+**Repository:** [github.com/muoylyna/L1N4-Portfolio](https://github.com/muoylyna/L1N4-Portfolio)
 
 ## Features
 
-- React, TypeScript, and Vite.
-- Responsive layouts for desktop and mobile.
-- English and Khmer language switching, with Khmer font support.
-- Reduced-motion support and interactive project detail views.
-- Editable project data and optional local screenshots.
-- Contact links and a form that opens a prefilled email in the visitor's mail app.
+- Responsive portfolio layout with an animated galaxy-inspired project preview.
+- English and Khmer language switching.
+- About, skills, projects, certificates, and contact sections.
+- Project detail dialog with technology tags and optional repository/demo links.
+- Accessible navigation, keyboard controls, and reduced-motion support.
+- Contact form that opens a prefilled email in the visitor's mail app.
 
-## Getting started
+## Technologies
 
-Requirements: Node.js 18 or newer and npm.
+- React 18
+- TypeScript
+- Vite
+- Lucide React
+- CSS
+
+## Requirements
+
+- Node.js 18 or newer
+- npm
+
+## Run locally
 
 ```bash
+git clone https://github.com/muoylyna/L1N4-Portfolio.git
+cd L1N4-Portfolio
 npm install
 npm run dev
 ```
 
-Create and preview a production build:
+Vite prints a local URL (usually `http://localhost:5173/`) when the development server is ready.
+
+## Production build
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## Editing portfolio content
+## Project screenshots
 
-- Update bilingual site content in `src/App.tsx`.
-- Add project details, links, technologies, and optional screenshots in `src/projects.ts`.
-- Store project screenshots in `public/projects/` and reference them with a public path such as `/projects/my-project.webp`.
-- The current project entries are editable placeholders; replace them with verified project information.
-- The Hero and About sections use `public/profile-photo-transparent.png`. The original and light-gray photo versions are retained in `public/`.
+Screenshots can be added under `docs/screenshots/` and embedded here when available.
 
-## Project structure
+## Portfolio content
 
-```text
-public/       Static images and project assets
-src/          React application, styles, and project data
-index.html    Page metadata and font loading
-```
+- Update bilingual site content and layout in `src/App.tsx`.
+- Edit project titles, descriptions, technologies, links, and optional preview images in `src/projects.ts`.
+- Store project images under `public/projects/` and reference them with paths such as `/projects/my-project.webp`.
+- The profile images are stored in `public/`.
+
+## Author
+
+**L1N4** — [GitHub](https://github.com/muoylyna)

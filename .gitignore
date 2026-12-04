@@ -1,6 +1,7 @@
 node_modules/
-dist/
-coverage/
+/dist/
+/build/
+/coverage/
 *.local
 *.tsbuildinfo
 

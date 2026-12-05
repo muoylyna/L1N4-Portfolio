@@ -1,17 +1,14 @@
 # L1N4 Portfolio
 
-A polished, responsive personal portfolio for L1N4, a Full Stack Developer. It presents selected work, technical interests, background, and contact links in English and Khmer.
-
-**Repository:** [github.com/muoylyna/L1N4-Portfolio](https://github.com/muoylyna/L1N4-Portfolio)
+L1N4 is a bilingual personal portfolio for a Full Stack Developer, presenting selected projects, technical skills, professional interests, and ways to get in touch.
 
 ## Features
 
-- Responsive portfolio layout with an animated galaxy-inspired project preview.
-- English and Khmer language switching.
-- About, skills, projects, certificates, and contact sections.
-- Project detail dialog with technology tags and optional repository/demo links.
-- Accessible navigation, keyboard controls, and reduced-motion support.
-- Contact form that opens a prefilled email in the visitor's mail app.
+- Responsive portfolio experience for desktop and mobile
+- English and Khmer language switcher
+- Project, skills, about, experience, and contact sections
+- Downloadable resume and direct contact links
+- Smooth navigation and polished project previews
 
 ## Technologies
 
@@ -23,21 +20,21 @@ A polished, responsive personal portfolio for L1N4, a Full Stack Developer. It p
 
 ## Requirements
 
-- Node.js 18 or newer
+- Node.js 20.19+ (or 22.12+)
 - npm
 
-## Run locally
+## Install and run locally
 
 ```bash
 git clone https://github.com/muoylyna/L1N4-Portfolio.git
 cd L1N4-Portfolio
-npm install
+npm ci
 npm run dev
 ```
 
-Vite prints a local URL (usually `http://localhost:5173/`) when the development server is ready.
+Open the local URL printed by Vite (usually `http://localhost:5173/`).
 
-## Production build
+To create and preview a production build:
 
 ```bash
 npm run build
@@ -48,13 +45,10 @@ npm run preview
 
 Screenshots can be added under `docs/screenshots/` and embedded here when available.
 
-## Portfolio content
+## Repository
 
-- Update bilingual site content and layout in `src/App.tsx`.
-- Edit project titles, descriptions, technologies, links, and optional preview images in `src/projects.ts`.
-- Store project images under `public/projects/` and reference them with paths such as `/projects/my-project.webp`.
-- The profile images are stored in `public/`.
+https://github.com/muoylyna/L1N4-Portfolio
 
 ## Author
 
-**L1N4** — [GitHub](https://github.com/muoylyna)
+L1N4

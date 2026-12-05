@@ -1,0 +1,27 @@
+L1N4
+FULL STACK DEVELOPER
+Building Digital Experiences.
+
+CONTACT
+Email: muoylyna58@gmail.com
+GitHub: https://github.com/muoylyna
+Telegram: https://t.me/muoylina111
+Languages: English and Khmer
+
+PROFILE
+Aspiring Full Stack Developer interested in building modern digital experiences, learning new technologies, developing web applications, and improving programming skills through practical projects.
+
+DEVELOPMENT PHILOSOPHY
+Continuous learning, clean code, creative problem-solving, and technology that provides real value.
+
+TECHNICAL SKILLS
+Frontend: HTML5, CSS3, JavaScript, TypeScript, React
+Backend: Node.js, Express.js, REST APIs
+Database: MySQL, MongoDB, SQL
+Tools: Git, GitHub, VS Code, Figma
+
+SELECTED PROJECTS
+L1N4 Personal Portfolio
+FB Video Downloader
+Payment Management System
+Tool Bot

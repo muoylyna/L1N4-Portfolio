@@ -26,7 +26,7 @@ L1N4 is a bilingual personal portfolio for a Full Stack Developer, presenting se
 ## Install and run locally
 
 ```bash
-git clone https://github.com/muoylyna/L1N4-Portfolio.git
+git clone --branch publish-local-source https://github.com/muoylyna/L1N4-Portfolio.git
 cd L1N4-Portfolio
 npm ci
 npm run dev
